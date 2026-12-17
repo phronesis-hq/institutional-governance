@@ -27,7 +27,8 @@ PHRONĒSIS is not represented as legally incorporated, registered, accredited or
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to contribute |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Conduct expectations |
 | `decisions/` | Decision records |
-| `templates/` | Repository file templates |
+| `.github/` | Issue and pull-request templates (auto-loaded by GitHub) |
+| `templates/README_TEMPLATE.md` | Reusable project README template |
 
 ## Status
 

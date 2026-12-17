@@ -1,6 +1,6 @@
 # BRAND_GUIDELINES.md
 
-**DRAFT — OWNER REVIEW REQUIRED.** (Spec §1, §3)
+**DRAFT — OWNER REVIEW REQUIRED.**
 
 ## Name forms
 

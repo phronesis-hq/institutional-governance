@@ -2,7 +2,7 @@
 
 **DRAFT — OWNER REVIEW REQUIRED.**
 
-Divisions are portfolio categories, not separate GitHub organisations (spec §4).
+Divisions are portfolio categories, not separate GitHub organisations.
 
 | Division | Scope | Example work |
 |---|---|---|

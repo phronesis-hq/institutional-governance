@@ -22,4 +22,4 @@
 
 ## Legal status
 
-PHRONĒSIS is **not** represented as legally incorporated, registered, accredited or trademark-protected. No such claim may be made without documentary evidence (spec §1, §10).
+PHRONĒSIS is **not** represented as legally incorporated, registered, accredited or trademark-protected. No such claim may be made without documentary evidence. See also [IP_AND_ASSET_POLICY.md](IP_AND_ASSET_POLICY.md).

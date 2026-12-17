@@ -1,6 +1,6 @@
 # SECURITY_POLICY.md
 
-**DRAFT — OWNER REVIEW REQUIRED.** (Spec §5.5)
+**DRAFT — OWNER REVIEW REQUIRED.**
 
 - Enable Dependabot alerts, secret scanning and push protection where the chosen plan supports them.
 - Code scanning where appropriate.
